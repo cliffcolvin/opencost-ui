@@ -11,6 +11,8 @@
     "test:watch": "vitest",
     "test:ui": "vitest --ui",
     "coverage": "vitest run --coverage",
+    "mock": "node tools/mock-api/server.mjs",
+    "serve:mock": "BASE_URL=http://localhost:9095/model npx parcel serve src/index.html --no-cache",
     "preinstall": "npx npm-force-resolutions"
   },
   "browserslist": [
